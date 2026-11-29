@@ -78,6 +78,10 @@
     "include": [],
     "exclude": []
   },
+  "spotify|spicetify-morphe-patches": {
+    "include": [],
+    "exclude": []
+  },
   "telegram|hushtelegram": {
     "include": [],
     "exclude": []
