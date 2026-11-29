@@ -1,0 +1,2 @@
+# spicetify-morphe-patches patches for spotify
+# Left empty to apply all default recommended patches automatically.
