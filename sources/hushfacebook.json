@@ -1,0 +1,17 @@
+[
+  {
+    "name": "hushfacebook"
+  },
+  {
+    "provider": "github",
+    "user": "SysAdminDoc",
+    "repo": "Hushfacebook",
+    "tag": "latest"
+  },
+  {
+    "provider": "github",
+    "user": "MorpheApp",
+    "repo": "morphe-cli",
+    "tag": "latest"
+  }
+]

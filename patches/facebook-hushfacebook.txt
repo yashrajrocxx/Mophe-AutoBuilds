@@ -1,0 +1,2 @@
+# hushfacebook patches for facebook
+# Left empty to apply all default recommended patches automatically.
