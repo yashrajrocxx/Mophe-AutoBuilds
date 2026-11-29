@@ -33,6 +33,10 @@
     "include": [],
     "exclude": []
   },
+  "facebook|hushfacebook": {
+    "include": [],
+    "exclude": []
+  },
   "gboard|jasonwu": {
     "include": [],
     "exclude": []
