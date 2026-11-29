@@ -1,7 +1,7 @@
 {
   "morphe": {
     "source": "morphe",
-    "old_tag": "v2.3.0",
+    "old_tag": "v2.4.0",
     "new_tag": "v2.4.0",
     "title": "v2.4.0",
     "url": "https://github.com/MorpheApp/morphe-patches/releases/tag/v2.4.0",
@@ -117,7 +117,7 @@
   },
   "hushpinterest": {
     "source": "hushpinterest",
-    "old_tag": "v0.0.14",
+    "old_tag": "v0.0.15",
     "new_tag": "v0.0.15",
     "title": "v0.0.15",
     "url": "https://github.com/SysAdminDoc/HushPinterest/releases/tag/v0.0.15",
@@ -155,7 +155,7 @@
   },
   "hushtelegram": {
     "source": "hushtelegram",
-    "old_tag": "v0.0.26",
+    "old_tag": "v0.0.27",
     "new_tag": "v0.0.27",
     "title": "v0.0.27",
     "url": "https://github.com/SysAdminDoc/HushTelegram/releases/tag/v0.0.27",
@@ -347,7 +347,7 @@
   },
   "jasonwu": {
     "source": "jasonwu",
-    "old_tag": "v4.4.0",
+    "old_tag": "v4.5.0",
     "new_tag": "v4.5.0",
     "title": "v4.5.0",
     "url": "https://github.com/jasonwu1994/Gboard-patches/releases/tag/v4.5.0",
@@ -461,22 +461,22 @@
   },
   "noam": {
     "source": "noam",
-    "old_tag": "v1.5.1",
-    "new_tag": "v1.5.2",
-    "title": "Noam's Morphe Patches 1.5.2",
-    "url": "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.5.2",
-    "published_at": "2026-11-26T11:49:34Z",
-    "body": "- chess.com: stockfish analysis patches again in morphe manager 2.7. manager 2.7 runs patches in a new java runtime that can't look up github.com on some phones, so the stockfish download failed. now the patch looks it up over dns over https when that happens, thanks to @quwi26 for finding the cause\n\n**Installing**: Morphe Manager gets the update from the source by itself. Patch chess.com again with Stockfish analysis on.\n",
+    "old_tag": "v1.5.2",
+    "new_tag": "v1.6.0",
+    "title": "Noam's Morphe Patches 1.6.0",
+    "url": "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.6.0",
+    "published_at": "2026-11-27T04:22:01Z",
+    "body": "- chess.com: the patches are for chess.com 4.10.29 now\n- chess.com: amoled black makes the bottom bar black too\n- gboard: the patches are for gboard 18.5.4 now, the version gboardwu moved to. 18.2.4 still works in this release\n- gboard: the mic can open google voice typing (speech services by google), which works offline, in place of whisper\n- gboard: the futo voice input app can be the voice typing engine too, thanks to @yair-654\n- gboard: the clipboard can keep items longer than 1 hour, up to forever, and show more than its 5 latest\n- gboard: the space bar's row can be made shorter, so the keyboard takes less of the screen\n- geocaching: a new account no longer gets stuck on a blank map after signing in\n\n**Installing**: Morphe Manager gets the update from the source by itself. Patch chess.com 4.10.29 and Gboard 18.5.4 from the original apps, and patch Geocaching again for the map fix.\n",
     "repos": [
       {
         "provider": "github",
         "user": "ImNoammm",
         "repo": "Noams-Morphe-Patches",
-        "tag": "v1.5.2",
-        "title": "Noam's Morphe Patches 1.5.2",
-        "body": "- chess.com: stockfish analysis patches again in morphe manager 2.7. manager 2.7 runs patches in a new java runtime that can't look up github.com on some phones, so the stockfish download failed. now the patch looks it up over dns over https when that happens, thanks to @quwi26 for finding the cause\n\n**Installing**: Morphe Manager gets the update from the source by itself. Patch chess.com again with Stockfish analysis on.\n",
-        "published_at": "2026-11-26T11:49:34Z",
-        "url": "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.5.2",
+        "tag": "v1.6.0",
+        "title": "Noam's Morphe Patches 1.6.0",
+        "body": "- chess.com: the patches are for chess.com 4.10.29 now\n- chess.com: amoled black makes the bottom bar black too\n- gboard: the patches are for gboard 18.5.4 now, the version gboardwu moved to. 18.2.4 still works in this release\n- gboard: the mic can open google voice typing (speech services by google), which works offline, in place of whisper\n- gboard: the futo voice input app can be the voice typing engine too, thanks to @yair-654\n- gboard: the clipboard can keep items longer than 1 hour, up to forever, and show more than its 5 latest\n- gboard: the space bar's row can be made shorter, so the keyboard takes less of the screen\n- geocaching: a new account no longer gets stuck on a blank map after signing in\n\n**Installing**: Morphe Manager gets the update from the source by itself. Patch chess.com 4.10.29 and Gboard 18.5.4 from the original apps, and patch Geocaching again for the map fix.\n",
+        "published_at": "2026-11-27T04:22:01Z",
+        "url": "https://github.com/ImNoammm/Noams-Morphe-Patches/releases/tag/v1.6.0",
         "is_cli": false,
         "is_patches": true
       },
