@@ -1,1 +1,1 @@
-[{"app": "tiktok", "arch": "arm64-v8a", "source": "hushfeed", "status": "success", "version": "47.9.3", "patches": ["Disable Play Store updates"], "dl_method": "download_playstore", "apk": "tiktok-arm64-v8a-hushfeed-v47.9.3.apk"}]
+[{"app": "tiktok", "arch": "arm64-v8a", "source": "hushfeed", "status": "success", "version": "48.0.4", "patches": ["Disable Play Store updates"], "dl_method": "download_playstore", "apk": "tiktok-arm64-v8a-hushfeed-v48.0.4.apk"}]
