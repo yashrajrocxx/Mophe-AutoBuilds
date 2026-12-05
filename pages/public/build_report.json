@@ -4,7 +4,7 @@
     "arch": "arm64-v8a",
     "source": "heval99",
     "status": "success",
-    "version": "1.100.58",
+    "version": "1.100.59",
     "patches": [
       "Brave Origin",
       "Disable telemetry",
@@ -12,7 +12,7 @@
       "Disable Play Store updates"
     ],
     "dl_method": "download_playstore",
-    "apk": "brave-arm64-v8a-heval99-v1.100.58.apk"
+    "apk": "brave-arm64-v8a-heval99-v1.100.59.apk"
   },
   {
     "app": "chess",
@@ -64,12 +64,16 @@
   },
   {
     "app": "google-photos",
-    "arch": "universal",
+    "arch": "arm64-v8a",
     "source": "rookie",
-    "status": "failed",
-    "version": null,
-    "patches": [],
-    "error": "Failed to download version 7.80.0.929302933"
+    "status": "success",
+    "version": "7.92.0.977185651",
+    "patches": [
+      "Change package name",
+      "Change installer source"
+    ],
+    "dl_method": "download_apkmirror",
+    "apk": "google-photos-arm64-v8a-morphe-patches-v7.92.0.977185651.apk"
   },
   {
     "app": "instagram",
@@ -136,13 +140,12 @@
     "arch": "arm64-v8a",
     "source": "morphe",
     "status": "success",
-    "version": "2026.37.0",
+    "version": "2026.40.0",
     "patches": [
-      "Disable Play Store updates"
+      "Change installer source"
     ],
-    "error": "Failed to download version 2026.40.0",
-    "dl_method": "download_playstore",
-    "apk": "reddit-arm64-v8a-morphe-v2026.37.0.apk"
+    "dl_method": "download_apkmirror",
+    "apk": "reddit-arm64-v8a-morphe-v2026.40.0.apk"
   },
   {
     "app": "sdmaidse",
@@ -194,24 +197,28 @@
   },
   {
     "app": "youtube-music",
-    "arch": "universal",
+    "arch": "arm64-v8a",
     "source": "morphe",
-    "status": "failed",
-    "version": null,
-    "patches": [],
-    "error": "Failed to download version 9.15.51"
+    "status": "success",
+    "version": "9.35.54",
+    "patches": [
+      "GmsCore support",
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "youtube-music-arm64-v8a-morphe-v9.35.54.apk"
   },
   {
     "app": "youtube",
     "arch": "universal",
     "source": "morphe",
     "status": "success",
-    "version": "21.30.216",
+    "version": "21.35.448",
     "patches": [
       "GmsCore support",
       "Change installer source"
     ],
     "dl_method": "download_apkmirror",
-    "apk": "youtube-universal-morphe-v21.30.216.apk"
+    "apk": "youtube-universal-morphe-v21.35.448.apk"
   }
 ]
