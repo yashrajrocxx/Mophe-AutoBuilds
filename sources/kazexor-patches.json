@@ -1,0 +1,17 @@
+[
+  {
+    "name": "kazexor-patches"
+  },
+  {
+    "provider": "github",
+    "user": "k4z3x0r",
+    "repo": "kazexor-patches",
+    "tag": "latest"
+  },
+  {
+    "provider": "github",
+    "user": "MorpheApp",
+    "repo": "morphe-cli",
+    "tag": "latest"
+  }
+]
