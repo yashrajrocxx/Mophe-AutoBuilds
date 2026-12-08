@@ -41,6 +41,10 @@
     "include": [],
     "exclude": []
   },
+  "google-maps|kazexor-patches": {
+    "include": [],
+    "exclude": []
+  },
   "google-photos|rookie": {
     "include": [
       "Change package name"
