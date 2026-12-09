@@ -62,6 +62,10 @@
     "include": [],
     "exclude": []
   },
+  "netflix|kazexor-patches": {
+    "include": [],
+    "exclude": []
+  },
   "oddmar|miguel-morphe-patches": {
     "include": [],
     "exclude": []
