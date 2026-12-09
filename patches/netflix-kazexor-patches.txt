@@ -1,0 +1,2 @@
+# kazexor-patches patches for netflix
+# Left empty to apply all default recommended patches automatically.
