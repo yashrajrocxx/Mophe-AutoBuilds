@@ -151,6 +151,14 @@
       "name": "Oddmar",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"apkFilterRegEx\":\"oddmar-arm64-v8a-.*-v.*\\\\.apk$\",\"versionExtractionRegEx\":\"oddmar-arm64-v8a-.*-v([^/]+)\\\\.apk$\",\"matchGroupToUse\":\"1\"}"
+    },
+    {
+      "id": "com.truecaller",
+      "url": "https://yashrajrocxx.github.io/Mophe-AutoBuilds/downloads.html",
+      "author": "yashrajrocxx",
+      "name": "Truecaller",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"apkFilterRegEx\":\"truecaller-arm64-v8a-.*-v.*\\\\.apk$\",\"versionExtractionRegEx\":\"truecaller-arm64-v8a-.*-v([^/]+)\\\\.apk$\",\"matchGroupToUse\":\"1\"}"
     }
   ]
 }
