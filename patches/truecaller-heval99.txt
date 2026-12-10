@@ -1,0 +1,2 @@
+# heval99 patches for truecaller
+# Left empty to apply all default recommended patches automatically.
