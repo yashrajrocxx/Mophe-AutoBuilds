@@ -79,6 +79,10 @@
     {
       "app_name": "truecaller",
       "source": "heval99"
+    },
+    {
+      "app_name": "google-maps",
+      "source": "kazexor-patches"
     }
   ]
 }
