@@ -131,5 +131,12 @@
     "arches": [
       "arm64-v8a"
     ]
+  },
+  {
+    "app_name": "truecaller",
+    "source": "heval99",
+    "arches": [
+      "arm64-v8a"
+    ]
   }
 ]
