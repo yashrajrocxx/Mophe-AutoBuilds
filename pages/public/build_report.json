@@ -1,1 +1,1 @@
-[{"app": "truecaller", "arch": "arm64-v8a", "source": "heval99", "status": "success", "version": "26.46.7", "patches": ["Disable Play Store updates"], "dl_method": "download_playstore", "apk": "truecaller-arm64-v8a-heval99-v26.46.7.apk"}]
+[{"app": "google-maps", "arch": "arm64-v8a", "source": "kazexor-patches", "status": "success", "version": "26.49.00.1032234246", "patches": ["Disable Play Store updates"], "dl_method": "download_playstore", "apk": "google-maps-arm64-v8a-kazexor-patches-v26.49.00.1032234246.apk"}]
