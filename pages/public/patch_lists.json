@@ -37,6 +37,10 @@
     "include": [],
     "exclude": []
   },
+  "facebook-lite|kazexor-patches": {
+    "include": [],
+    "exclude": []
+  },
   "gboard|jasonwu": {
     "include": [],
     "exclude": []
