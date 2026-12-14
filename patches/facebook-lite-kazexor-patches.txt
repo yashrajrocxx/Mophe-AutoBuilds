@@ -1,0 +1,2 @@
+# kazexor-patches patches for facebook-lite
+# Left empty to apply all default recommended patches automatically.
