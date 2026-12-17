@@ -80,7 +80,7 @@
     "app_name": "pocketcasts",
     "source": "rushiranpise",
     "arches": [
-      "arm64-v8a"
+      "universal"
     ]
   },
   {
