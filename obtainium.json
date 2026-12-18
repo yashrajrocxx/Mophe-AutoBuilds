@@ -167,6 +167,14 @@
       "name": "Pocket Casts",
       "preferredApkIndex": 0,
       "additionalSettings": "{\"apkFilterRegEx\":\"pocketcasts-universal-.*-v.*\\\\.apk$\",\"versionExtractionRegEx\":\"pocketcasts-universal-.*-v([^/]+)\\\\.apk$\",\"matchGroupToUse\":\"1\"}"
+    },
+    {
+      "id": "com.mxtech.videoplayer.ad",
+      "url": "https://yashrajrocxx.github.io/Mophe-AutoBuilds/downloads.html",
+      "author": "yashrajrocxx",
+      "name": "Mx Player",
+      "preferredApkIndex": 0,
+      "additionalSettings": "{\"apkFilterRegEx\":\"mx-player-arm64-v8a-.*-v.*\\\\.apk$\",\"versionExtractionRegEx\":\"mx-player-arm64-v8a-.*-v([^/]+)\\\\.apk$\",\"matchGroupToUse\":\"1\"}"
     }
   ]
 }
