@@ -83,6 +83,10 @@
     {
       "app_name": "google-maps",
       "source": "kazexor-patches"
+    },
+    {
+      "app_name": "mx-player",
+      "source": "ginarena-patch"
     }
   ]
 }
