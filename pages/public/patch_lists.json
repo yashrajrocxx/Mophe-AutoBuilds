@@ -66,6 +66,10 @@
     "include": [],
     "exclude": []
   },
+  "mx-player|ginarena-patch": {
+    "include": [],
+    "exclude": []
+  },
   "netflix|kazexor-patches": {
     "include": [],
     "exclude": []
