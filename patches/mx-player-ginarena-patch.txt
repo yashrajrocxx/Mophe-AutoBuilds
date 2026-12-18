@@ -1,0 +1,2 @@
+# ginarena-patch patches for mx-player
+# Left empty to apply all default recommended patches automatically.

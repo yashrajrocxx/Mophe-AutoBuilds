@@ -1,0 +1,17 @@
+[
+  {
+    "name": "ginarena-patch"
+  },
+  {
+    "provider": "github",
+    "user": "ginDoki19",
+    "repo": "GinArena-patch",
+    "tag": "latest"
+  },
+  {
+    "provider": "github",
+    "user": "MorpheApp",
+    "repo": "morphe-cli",
+    "tag": "latest"
+  }
+]
