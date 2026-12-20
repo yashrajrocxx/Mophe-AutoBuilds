@@ -58,6 +58,10 @@
       "Enable DCIM folders backup control"
     ]
   },
+  "hypic|hxreborn-morphe-patches": {
+    "include": [],
+    "exclude": []
+  },
   "instagram|hushgram": {
     "include": [],
     "exclude": []
