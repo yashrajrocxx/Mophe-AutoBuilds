@@ -1,0 +1,2 @@
+# hxreborn-morphe-patches patches for hypic
+# Left empty to apply all default recommended patches automatically.

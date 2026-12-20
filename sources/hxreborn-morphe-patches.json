@@ -1,0 +1,17 @@
+[
+  {
+    "name": "hxreborn-morphe-patches"
+  },
+  {
+    "provider": "github",
+    "user": "hxreborn",
+    "repo": "morphe-patches",
+    "tag": "latest"
+  },
+  {
+    "provider": "github",
+    "user": "MorpheApp",
+    "repo": "morphe-cli",
+    "tag": "latest"
+  }
+]
