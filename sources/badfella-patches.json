@@ -1,0 +1,17 @@
+[
+  {
+    "name": "badfella-patches"
+  },
+  {
+    "provider": "github",
+    "user": "XBadFellaX",
+    "repo": "BadFella-Patches",
+    "tag": "latest"
+  },
+  {
+    "provider": "github",
+    "user": "MorpheApp",
+    "repo": "morphe-cli",
+    "tag": "latest"
+  }
+]

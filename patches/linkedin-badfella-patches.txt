@@ -1,0 +1,2 @@
+# badfella-patches patches for linkedin
+# Left empty to apply all default recommended patches automatically.
