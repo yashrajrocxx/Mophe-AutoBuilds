@@ -1,5 +1,29 @@
 [
   {
+    "app": "chess",
+    "arch": "arm64-v8a",
+    "source": "noam",
+    "status": "success",
+    "version": "4.10.40-googleplay",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "chess-arm64-v8a-noam-v4.10.40-googleplay.apk"
+  },
+  {
+    "app": "gboard",
+    "arch": "arm64-v8a",
+    "source": "jasonwu",
+    "status": "success",
+    "version": "18.8.3.1022711984-release",
+    "patches": [
+      "Change installer source"
+    ],
+    "dl_method": "download_apkmirror",
+    "apk": "gboard-arm64-v8a-jasonwu-v18.8.3.1022711984-release.apk"
+  },
+  {
     "app": "google-maps",
     "arch": "arm64-v8a",
     "source": "kazexor-patches",
@@ -29,32 +53,36 @@
     "arch": "arm64-v8a",
     "source": "hushgram",
     "status": "success",
-    "version": "459.0.0.47.68",
+    "version": "460.0.0.45.74",
     "patches": [
       "Disable Play Store updates"
     ],
     "dl_method": "download_playstore",
-    "apk": "instagram-arm64-v8a-hushgram-patches-v459.0.0.47.68.apk"
+    "apk": "instagram-arm64-v8a-hushgram-patches-v460.0.0.45.74.apk"
   },
   {
-    "app": "mx-player",
+    "app": "pinterest",
     "arch": "arm64-v8a",
-    "source": "ginarena-patch",
-    "status": "failed",
-    "version": null,
-    "patches": []
-  },
-  {
-    "app": "telegram",
-    "arch": "arm64-v8a",
-    "source": "hushtelegram",
+    "source": "hushpinterest",
     "status": "success",
-    "version": "13.4.6",
+    "version": "14.47.0",
     "patches": [
       "Disable Play Store updates"
     ],
     "dl_method": "download_playstore",
-    "apk": "telegram-arm64-v8a-hushtelegram-patches-v13.4.6.apk"
+    "apk": "pinterest-arm64-v8a-hushpinterest-patches-v14.47.0.apk"
+  },
+  {
+    "app": "reddit",
+    "arch": "arm64-v8a",
+    "source": "morphe",
+    "status": "success",
+    "version": "2026.40.0",
+    "patches": [
+      "Change installer source"
+    ],
+    "dl_method": "download_apkmirror",
+    "apk": "reddit-arm64-v8a-morphe-v2026.40.0.apk"
   },
   {
     "app": "threads",
@@ -73,9 +101,22 @@
     "version": "9.35.54",
     "patches": [
       "GmsCore support",
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "youtube-music-arm64-v8a-morphe-v9.35.54.apk"
+  },
+  {
+    "app": "youtube",
+    "arch": "universal",
+    "source": "morphe",
+    "status": "success",
+    "version": "21.35.448",
+    "patches": [
+      "GmsCore support",
       "Change installer source"
     ],
     "dl_method": "download_apkmirror",
-    "apk": "youtube-music-arm64-v8a-morphe-v9.35.54.apk"
+    "apk": "youtube-universal-morphe-v21.35.448.apk"
   }
 ]
