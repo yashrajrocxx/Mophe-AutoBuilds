@@ -1,5 +1,20 @@
 [
   {
+    "app": "brave",
+    "arch": "arm64-v8a",
+    "source": "heval99",
+    "status": "success",
+    "version": "1.101.67",
+    "patches": [
+      "Brave Origin",
+      "Disable telemetry",
+      "Hide promotional prompts",
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "brave-arm64-v8a-heval99-v1.101.67.apk"
+  },
+  {
     "app": "chess",
     "arch": "arm64-v8a",
     "source": "noam",
@@ -10,6 +25,30 @@
     ],
     "dl_method": "download_playstore",
     "apk": "chess-arm64-v8a-noam-v4.10.40-googleplay.apk"
+  },
+  {
+    "app": "depthwallpaper",
+    "arch": "arm64-v8a",
+    "source": "rushiranpise",
+    "status": "success",
+    "version": "2.1.08",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "depthwallpaper-arm64-v8a-morphe-patches-v2.1.08.apk"
+  },
+  {
+    "app": "discord",
+    "arch": "arm64-v8a",
+    "source": "venus",
+    "status": "success",
+    "version": "351.11 - Stable",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "discord-arm64-v8a-venus-v351.11 - Stable.apk"
   },
   {
     "app": "gboard",
@@ -61,6 +100,30 @@
     "apk": "instagram-arm64-v8a-hushgram-patches-v460.0.0.45.74.apk"
   },
   {
+    "app": "minimalwidgets",
+    "arch": "arm64-v8a",
+    "source": "rushiranpise",
+    "status": "success",
+    "version": "2.1.04",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "minimalwidgets-arm64-v8a-morphe-patches-v2.1.04.apk"
+  },
+  {
+    "app": "oddmar",
+    "arch": "arm64-v8a",
+    "source": "miguel-morphe-patches",
+    "status": "success",
+    "version": "0.111",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "oddmar-arm64-v8a-miguel-morphe-patches-v0.111.apk"
+  },
+  {
     "app": "pinterest",
     "arch": "arm64-v8a",
     "source": "hushpinterest",
@@ -71,6 +134,18 @@
     ],
     "dl_method": "download_playstore",
     "apk": "pinterest-arm64-v8a-hushpinterest-patches-v14.47.0.apk"
+  },
+  {
+    "app": "pocketcasts",
+    "arch": "universal",
+    "source": "rushiranpise",
+    "status": "success",
+    "version": "8.16",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "pocketcasts-universal-morphe-patches-v8.16.apk"
   },
   {
     "app": "reddit",
@@ -85,6 +160,30 @@
     "apk": "reddit-arm64-v8a-morphe-v2026.40.0.apk"
   },
   {
+    "app": "sdmaidse",
+    "arch": "arm64-v8a",
+    "source": "paresh",
+    "status": "success",
+    "version": "1.7.3-rc0",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "sdmaidse-arm64-v8a-paresh-v1.7.3-rc0.apk"
+  },
+  {
+    "app": "telegram",
+    "arch": "arm64-v8a",
+    "source": "hushtelegram",
+    "status": "success",
+    "version": "13.4.6",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "telegram-arm64-v8a-hushtelegram-patches-v13.4.6.apk"
+  },
+  {
     "app": "threads",
     "arch": "universal",
     "source": "hushthreads",
@@ -92,6 +191,27 @@
     "version": null,
     "patches": [],
     "error": "Failed to download version 458.0.0.54.164"
+  },
+  {
+    "app": "truecaller",
+    "arch": "arm64-v8a",
+    "source": "heval99",
+    "status": "success",
+    "version": "26.49.9",
+    "patches": [
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "truecaller-arm64-v8a-heval99-v26.49.9.apk"
+  },
+  {
+    "app": "twitter",
+    "arch": "universal",
+    "source": "piko-newx",
+    "status": "failed",
+    "version": null,
+    "patches": [],
+    "error": "Failed to download version 12.38.1-prod.01"
   },
   {
     "app": "youtube-music",
