@@ -1,18 +1,15 @@
 [
   {
-    "app": "brave",
+    "app": "gboard",
     "arch": "arm64-v8a",
-    "source": "heval99",
+    "source": "jasonwu",
     "status": "success",
-    "version": "1.101.68",
+    "version": "18.8.3.1022711984-release",
     "patches": [
-      "Brave Origin",
-      "Disable telemetry",
-      "Hide promotional prompts",
-      "Disable Play Store updates"
+      "Change installer source"
     ],
-    "dl_method": "download_playstore",
-    "apk": "brave-arm64-v8a-heval99-v1.101.68.apk"
+    "dl_method": "download_apkmirror",
+    "apk": "gboard-arm64-v8a-jasonwu-v18.8.3.1022711984-release.apk"
   },
   {
     "app": "google-maps",
@@ -27,28 +24,17 @@
     "apk": "google-maps-arm64-v8a-kazexor-patches-v26.50.01.1037654286.apk"
   },
   {
-    "app": "instagram",
+    "app": "google-photos",
     "arch": "arm64-v8a",
-    "source": "hushgram",
+    "source": "rookie",
     "status": "success",
-    "version": "460.0.0.45.74",
+    "version": "8.2.1.1030128190",
     "patches": [
-      "Disable Play Store updates"
+      "Change package name",
+      "Change installer source"
     ],
-    "dl_method": "download_playstore",
-    "apk": "instagram-arm64-v8a-hushgram-patches-v460.0.0.45.74.apk"
-  },
-  {
-    "app": "pinterest",
-    "arch": "arm64-v8a",
-    "source": "hushpinterest",
-    "status": "success",
-    "version": "14.47.0",
-    "patches": [
-      "Disable Play Store updates"
-    ],
-    "dl_method": "download_playstore",
-    "apk": "pinterest-arm64-v8a-hushpinterest-patches-v14.47.0.apk"
+    "dl_method": "download_apkmirror",
+    "apk": "google-photos-arm64-v8a-morphe-patches-v8.2.1.1030128190.apk"
   },
   {
     "app": "telegram",
@@ -72,24 +58,28 @@
     "error": "Failed to download version 458.0.0.54.164"
   },
   {
-    "app": "truecaller",
+    "app": "twitter",
     "arch": "arm64-v8a",
-    "source": "heval99",
+    "source": "piko-newx",
     "status": "success",
-    "version": "26.49.9",
+    "version": "12.41.0-prod.01",
     "patches": [
       "Disable Play Store updates"
     ],
     "dl_method": "download_playstore",
-    "apk": "truecaller-arm64-v8a-heval99-v26.49.9.apk"
+    "apk": "twitter-arm64-v8a-piko-newx-patches-v12.41.0-prod.01.apk"
   },
   {
-    "app": "twitter",
-    "arch": "universal",
-    "source": "piko-newx",
-    "status": "failed",
-    "version": null,
-    "patches": [],
-    "error": "Failed to download version 12.38.1-prod.01"
+    "app": "youtube-music",
+    "arch": "arm64-v8a",
+    "source": "morphe",
+    "status": "success",
+    "version": "9.35.54",
+    "patches": [
+      "GmsCore support",
+      "Disable Play Store updates"
+    ],
+    "dl_method": "download_playstore",
+    "apk": "youtube-music-arm64-v8a-morphe-v9.35.54.apk"
   }
 ]
